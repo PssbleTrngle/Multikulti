@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.possible_triangle.multikulti.registrate.neoforge.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "HolderMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

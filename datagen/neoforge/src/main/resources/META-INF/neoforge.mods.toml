@@ -1,6 +1,6 @@
 modLoader = "lowcodefml"
 loaderVersion = "[1,)"
-license = 'https://github.com/${repository}/blob/1.21.x/LICENSE.txt'
+license = 'https://github.com/${repository}/blob/HEAD/LICENSE.txt'
 issueTrackerURL = "https://github.com/${repository}/issues"
 
 [[mods]]

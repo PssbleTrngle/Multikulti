@@ -4,6 +4,8 @@ plugins {
 
 neoforge {
     dependOn(project(":registrate-common"))
+
+    injectInterfaces()
 }
 
 dependencies {
