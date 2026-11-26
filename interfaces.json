@@ -1,5 +1,5 @@
 {
   "net/minecraft/core/Holder": [
-    "com/possible_triangle/multikulti/registrate/HolderExtensions"
+    "com/possible_triangle/multikulti/registrate/HolderExtensions<T>"
   ]
 }
